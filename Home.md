@@ -1,0 +1,1 @@
+Welcome to the developers_training_public wiki!
