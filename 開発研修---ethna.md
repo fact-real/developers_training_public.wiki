@@ -48,7 +48,7 @@ http://dqn.sakusakutto.jp/ethna/ethna-helloworld-thumb-426x262.jpg
 　
 #### 課題
 
-新しいアプリケーションを作成し、[開発研修 HTML](https://github.com/fact-real/developers_training/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-HTML)と同じ仕様のフォーム画面を構築して下さい。  
+新しいアプリケーションを作成し、[開発研修 HTML](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-HTML)と同じ仕様のフォーム画面を構築して下さい。  
 またフォームで入力した値が登録出来るDBを構築し、フォーム画面でDBに登録出来るようにして下さい。  
 構築したものは全てGithubで管理しPRを送って下さい。  
 コミットやPRはまとめて1つでやろうとせず、アプリケーション生成で一旦コミット、PRするなど、レビューがしやすいように粒度を決めて下さい。
