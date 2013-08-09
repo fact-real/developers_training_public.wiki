@@ -1,1 +1,62 @@
-Welcome to the developers_training_public wiki!
+fact-realで開発するにあたり、必要な事を学んでいきます。
+
+## はじめに
+- [研修の進め方](https://github.com/fact-real/developers_training_public/wiki/%E7%A0%94%E4%BF%AE%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9)
+- [デバッグの基本](https://github.com/fact-real/developers_training_public/wiki/%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%AE%E5%9F%BA%E6%9C%AC)
+- [工数見積り](https://github.com/fact-real/developers_training_public/wiki/%E5%B7%A5%E6%95%B0%E8%A6%8B%E7%A9%8D%E3%82%8A)
+- [バックアップ](https://github.com/fact-real/developers_training_public/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)
+
+## 作業環境
+- [作業環境の作成](https://github.com/fact-real/developers_training_public/wiki/%E4%BD%9C%E6%A5%AD%E7%92%B0%E5%A2%83%E3%81%AE%E4%BD%9C%E6%88%90)
+
+## 研修一覧
+
+|カテゴリ|項目|研修|内容|
+|---|---|---|----
+| Linux | [Linux](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux) | [コマンドを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#) | 必要なコマンドについて学ぶ
+| | | [負荷、ログ解析をしてみる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#-5) | 負荷の調査やアクセスログ解析で便利なコマンドについてを学ぶ
+| | | [パッケージ管理](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#-9) | yum, aptitudeなどを用いてソフトをインストールする
+| | | [ソースインストール](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#-14) | rpmなどのソースからソフトをインストールする
+| | [Vim](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Vim) | [ファイルを編集する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Vim#) | Vimを使いコマンドを使ってファイルを編集する
+| | | [Vimをカスタマイズする](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Vim#vim) | vimrcファイルを編集してVimをカスタマイズする
+| | [正規表現](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE) | [正規表現による検索](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE) | 正規表現を用いて様々な文字列パターンを検索します
+| Git | [Git](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Git) | [Gitを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Git#git) | Gitの概要や構成について学びます
+| | | [コマンドを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Git#-3) |  Gitの基本的なコマンドを学びます
+| | | [Gitのブランチ運用](https://github.com/fact-real/developers_training_public/wiki/Git%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E9%81%8B%E7%94%A8) | fact-realでのGitのブランチ運用について学びます
+| | [Github](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Github) | [Githubを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Github#github) | issueやforkなどGithubの機能を学ぶ
+| |  | [Githubを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Github#github-1) | Githubを使いGitとの連携を学びます
+| 言語 | PHP | 文字を出力する | PHPを実行してHello World!を出力する
+| | [Ruby](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby) | [インストール](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby#ruby) | Rubyをインストールします
+| | | [Rubyの文法](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby#ruby) | 基本的なRubyの文法を理解します
+| | JavaScript | 文字を出力する | JavaScriptを実行してHello World!を出力する
+| フレームワーク | フレームワーク | MVCを理解する | MVCフレームワークについて調べる
+| | [Ethna](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Ethna) | [アプリケーションを自動生成する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Ethna#) | Ethnaでのアプリケーションの立ち上げを学びます
+| | | [ログイン画面を構築する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Ethna#-4) | アクション、ビュー、テンプレートを理解しながらログイン画面を構築します
+| | | [フォーム画面を構築する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Ethna#-8) | フォーム画面を構築し、DBに登録する一連の流れを学びます。
+| | Symfony | Symfonyを入れる | Symfonyを用いてHello World!を出力する
+| | [Rails](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails) | [コマンドを調べる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#) | 基本的なRailsのコマンドについて理解します
+| |  | [Railsを起動する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#rails) | 自力でRailsのセットアップをします
+| | | [ブログを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#-6) | Railsを用いてアプリを作ります
+| ミドルウェア | Apache | インストール | Apacheをソースからインストールする
+| | | VirtualHostを設定する | confファイルを用いてVirtualHostを切る
+| | | moduleを設定する | confファイルを用いてmoduleを設定してみる
+| | MySQL | インストール | MySQLをインストールする
+| | | DB作成 | mysqlコマンドからDBを作成する
+| | | テーブル作成 | mysqlコマンドからテーブルを作成する
+| | | SQL発行 | mysqlコマンドからINSERT、SELECT文などのSQLを発行する
+| ツール | [DB設計](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB) | [MySQL Workbench](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#mysql-workbench) | MySQL Workbenchのインストール、使い方を学びます
+| | | [OBER](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#ober) | OBERの使い方を学びます
+| フロントエンド | HTML | Hello World! | head、bodyタグ等を用いて文字を表示する
+| | |  タグを使う | 画像、表組、リンクなどをタグを使って表示する
+| | |  [フォームを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-HTML) | inputタグを用いてフォームを作成する
+| | CSS | | 
+| | HTML5 | | 
+| | LESS | LESSを導入する | less.jsを用いてLESSをHTMLから読み込む 
+| | | LESSを記述する | 変数やmixinを用いてLESSを記述、HTMLに適用する
+| | | LESS to CSS | 作成したLESSをCSSにコンパイルする
+| | Sass | | 
+| | CoffeeScript | | 
+| | Knockout.js | | 
+| ネットワーク/セキュリティ| ネットワーク | | 
+| | フロントエンドセキュリティ | |
+| | サーバーサイドセキュリティ | |
