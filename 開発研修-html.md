@@ -22,7 +22,7 @@ HTML5で作成して下さい。
 
 
 ***
-![top](https://raw.github.com/fact-real/developers_training_public/master/sample/html_top.png
+![top](https://raw.github.com/fact-real/developers_training_public/master/sample/html_top.png)
 ***
 
 ### ■入力フォーム
