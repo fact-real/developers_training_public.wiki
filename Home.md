@@ -13,10 +13,11 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 
 |カテゴリ|項目|研修|内容|
 |---|---|---|----
-| Linux | [Linux](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux) | [コマンドを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#) | 必要なコマンドについて学ぶ
-| | | [負荷、ログ解析をしてみる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#-5) | 負荷の調査やアクセスログ解析で便利なコマンドについてを学ぶ
-| | | [パッケージ管理](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#-9) | yum, aptitudeなどを用いてソフトをインストールする
-| | | [ソースインストール](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#-14) | rpmなどのソースからソフトをインストールする
+| Linux | [Linux](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux) | [コマンドを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E4%BD%BF%E3%81%86) | 必要なコマンドについて学ぶ
+| | | [負荷、ログ解析をしてみる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#%E8%B2%A0%E8%8D%B7%E3%83%AD%E3%82%B0%E8%A7%A3%E6%9E%90%E3%82%92%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B) | 負荷の調査やアクセスログ解析で便利なコマンドについてを学ぶ
+| | | [パッケージ管理](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86) | yum, aptitudeなどを用いてソフトをインストールする
+| | | [ソースインストール](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB) | rpmなどのソースからソフトをインストールする
+| | | [鍵交換](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#%E9%8D%B5%E4%BA%A4%E6%8F%9B) | SSH接続について学ぶ
 | | [Vim](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Vim) | [ファイルを編集する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Vim#) | Vimを使いコマンドを使ってファイルを編集する
 | | | [Vimをカスタマイズする](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Vim#vim) | vimrcファイルを編集してVimをカスタマイズする
 | | [正規表現](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE) | [正規表現による検索](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE) | 正規表現を用いて様々な文字列パターンを検索します
