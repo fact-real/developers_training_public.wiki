@@ -80,3 +80,24 @@ Recipeのpackageリソースを用いてライブラリをインストールし�
 - Recipeを編集してgccをバージョンを指定してインストールする
 
 上記を全て1つのRecipeファイルにまとて、実行結果はissueに記述して下さい。
+
+--
+
+### ■ソースインストール
+
+#### 目的
+
+attributes、files, templatesを使ってソースからミドルウェアをインストールします。
+
+#### 課題
+
+PHPを以下を満たす形でインストールして下さい。  
+参考：https://github.com/opscode-cookbooks/php
+
+- ソースファイルをfilesで管理
+- PHPの設定ファイルをtemplatesで管理
+- templates内の変更したい項目値(mbstringなど)をattributesで管理
+- files、templates、attributesを使ってPHPをインストールするRecipeを作成
+- `chef-solo`コマンドを実行してPHPをインストール
+
+実行結果とインストール確認のログはissueに記述して下さい。
