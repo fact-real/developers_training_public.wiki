@@ -1,11 +1,15 @@
 # CoffeeScriptを触ってみる
 
-## #1
+
+### 課題
+
+#### 概要
+
 * CoffeeScriptについて調べてください
  * http://coffeescript.org/
 
-### 課題
 #### 文字列
+
 * 文字列連結
  * helloとworldを連結して`hello world`にする
 
