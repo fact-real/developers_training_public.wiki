@@ -10,13 +10,13 @@ Chefとはどういう仕組かを理解してもらいます。
 
 #### 課題
 
-- Chefとはどんなツールか調べて下さい。
-- Chefの以下ツール群について調べて下さい。
+- Chefとはどんなツールか調べて下さい
+- Chefの以下ツール群について調べて下さい
  - chef-server
  - chef-client
  - chef-solo
  - knife
-- Chefの以下構成要素について役割を調べて下さい。
+- Chefの以下構成要素について役割を調べて下さい
  - Cookbook
  - Recipe
  - Resource
@@ -35,8 +35,7 @@ Chefとはどういう仕組かを理解してもらいます。
 
 #### 課題
 
-[公式ドキュメント](https://learnchef.opscode.com/)を参考にしChefをインストールして下さい。 
-※インストール前にRubyのバージョンを確認すること 
+[公式ドキュメント](https://learnchef.opscode.com/)を参考にしChefをインストールして下さい。※インストール前にRubyのバージョンを確認すること  
 対応が終わったらインストールログをissueに記述して下さい。
 
 --
@@ -45,15 +44,39 @@ Chefとはどういう仕組かを理解してもらいます。
 
 #### 目的
 
-Chefを用いてログを出力します。
+簡単なRecipeを作成し、実際にChefを起動してみます。
 
 #### 課題
 
 `Hello Chef!`とログを出力するRecipeを作成し、`chef-solo`コマンドを起動して実際に出力して下さい。
 
-- knifeの設定
-- `knife`コマンドでリポジトリを作成
-- `knife`コマンドでCookbookを作成
-- `solo.rb`でパスを設定
-- Recipeを編集
-- chef-solo用のNodeとrun_listを作成
+- knifeの設定をする
+- `knife`コマンドでリポジトリを作成する
+- `knife`コマンドでCookbookを作成する
+- `solo.rb`でパスを設定する
+- Recipeを編集する
+- chef-solo用のNodeファイルとrun_listを作成する
+- `solo.rb`とNodeファイルを指定して`chef-solo`コマンドを実行する
+
+実行結果はissueに記述して下さい。
+
+--
+
+### ■パッケージインストール
+
+#### 目的
+
+Recipeのpackageリソースを用いてライブラリをインストールします。  
+参考：http://docs.opscode.com/resource_package.html
+
+#### 課題
+
+インストールなどは全てpackageを用いて行って下さい。
+
+- Recipeを編集してzshをインストールする
+- Recipeを編集してzsh、gcc、makeをインストールする
+ - 1つ1つpackageを指定するのではなくRubyを上手く使ってまとめてインストールして下さい
+- Recipeを編集してgccをアンインストールする
+- Recipeを編集してgccをバージョンを指定してインストールする
+
+上記を全て1つのRecipeファイルにまとて、実行結果はissueに記述して下さい。
