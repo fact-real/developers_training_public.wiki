@@ -1,6 +1,8 @@
-PHPについては必ず公式ドキュメントを参考にして下さい。
-
+PHPについては必ず公式ドキュメントを参考にして下さい。  
 http://php.net/manual/ja/index.php
+
+コーディングルールはPEARに基づいて下さい。  
+http://pear.php.net/manual/ja/standards.php
 
 ### PHPのインストール
 
