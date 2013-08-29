@@ -26,7 +26,9 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | | [Gitのブランチ運用](https://github.com/fact-real/developers_training_public/wiki/Git%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E9%81%8B%E7%94%A8) | fact-realでのGitのブランチ運用について学びます
 | | [Github](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Github) | [Githubを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#github%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | issueやforkなどGithubの機能を学ぶ
 | |  | [Githubを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#github%E3%82%92%E4%BD%BF%E3%81%86) | Githubを使いGitとの連携を学びます
-| 言語 | PHP | 文字を出力する | PHPを実行してHello World!を出力する
+| 言語 | [PHP](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP) | [インストール](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#php%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB) | PHPをインストールします。
+| | | [フォーム作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E4%BD%9C%E6%88%90) | PHPでのフォーム作成を学びます
+| | | [DB操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%80%A4%E3%81%AEdb%E7%99%BB%E9%8C%B2) | PHPでのDB操作を学びます
 | | [Ruby](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby) | [インストール](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-ruby#ruby%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB) | Rubyをインストールします
 | | | [Rubyの文法](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-ruby#ruby%E3%81%AE%E6%96%87%E6%B3%95) | 基本的なRubyの文法を理解します
 | | JavaScript | 文字を出力する | JavaScriptを実行してHello World!を出力する
