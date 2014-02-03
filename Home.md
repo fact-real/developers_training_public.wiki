@@ -30,7 +30,10 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | フロントエンド | [HTML/HTML5](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5) | [HTMLを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-html%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | HTMLや構造について理解する
 | | | [HTMLタグ](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-html%E3%82%BF%E3%82%B0) | HTMLタグを用いてフォームを作る
 | | | [文章構造](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-%E6%96%87%E7%AB%A0%E6%A7%8B%E9%80%A0) | HTML5の文章構造を理解する
-| | CSS | | 
+| | [CSS](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS) | [CSSを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#wiki-css%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | CSSの概念や記述方法を理解する
+| | | [CSSを用いたレイアウト](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#wiki-css%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88) | CSSを用いてレイアウトを変更する
+| | | [CSSの外部ファイル化](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#wiki-css%E3%81%AE%E5%A4%96%E9%83%A8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%8C%96) | CSSを外部ファイル化し読み込む
+| | | [CSSのパフォーマンスチューニング](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#wiki-css%E3%81%AE%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0) | CSSのパフォーマンスチューニングを学ぶ
 | | LESS | LESSを導入する | less.jsを用いてLESSをHTMLから読み込む 
 | | | LESSを記述する | 変数やmixinを用いてLESSを記述、HTMLに適用する
 | | | LESS to CSS | 作成したLESSをCSSにコンパイルする
