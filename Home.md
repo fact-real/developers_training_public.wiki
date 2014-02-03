@@ -36,12 +36,12 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | | [CSSのパフォーマンスチューニング](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#wiki-css%E3%81%AE%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0) | CSSのパフォーマンスチューニングを学ぶ
 | | LESS | | 
 | | Sass | | 
+| | JavaScript | | 
 | | [CoffeeScript](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript) | [CoffeeScriptを触ってみる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript#coffeescript%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B) | CoffeeScriptを導入して実際に触ってみます
 | | Knockout.js | | 
 | サーバサイド | [PHP](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP) | [フォーム作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E4%BD%9C%E6%88%90) | PHPでのフォーム作成を学びます
 | | | [DB操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%80%A4%E3%81%AEdb%E7%99%BB%E9%8C%B2) | PHPでのDB操作を学びます
 | | [Ruby](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby) | [Rubyの文法](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-ruby#ruby%E3%81%AE%E6%96%87%E6%B3%95) | 基本的なRubyの文法を理解します
-| | JavaScript | 文字を出力する | JavaScriptを実行してHello World!を出力する
 | フレームワーク | フレームワーク | MVCを理解する | MVCフレームワークについて調べる
 | | [Ethna](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Ethna) | [アプリケーションを自動生成する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---ethna#%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E8%87%AA%E5%8B%95%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B) | Ethnaでのアプリケーションの立ち上げを学びます
 | | | [ログイン画面を構築する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---ethna#%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E7%94%BB%E9%9D%A2%E3%82%92%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B) | アクション、ビュー、テンプレートを理解しながらログイン画面を構築します
