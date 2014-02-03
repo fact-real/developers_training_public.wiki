@@ -47,13 +47,14 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | [Rails](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails) | [コマンドを調べる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-rails#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B) | 基本的なRailsのコマンドについて理解します
 | |  | [Railsを起動する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-rails#rails%E3%82%92%E8%B5%B7%E5%8B%95%E3%81%99%E3%82%8B) | 自力でRailsのセットアップをします
 | | | [ブログを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B) | Railsを用いてアプリを作ります
-| ミドルウェア | Apache | インストール | Apacheをソースからインストールする
-| | | VirtualHostを設定する | confファイルを用いてVirtualHostを切る
+| ミドルウェア | Apache | VirtualHostを設定する | confファイルを用いてVirtualHostを切る
 | | | moduleを設定する | confファイルを用いてmoduleを設定してみる
-| | MySQL | インストール | MySQLをインストールする
+| | MySQL | ユーザ作成 | mysqlコマンドからユーザを作成する
 | | | DB作成 | mysqlコマンドからDBを作成する
 | | | テーブル作成 | mysqlコマンドからテーブルを作成する
 | | | SQL発行 | mysqlコマンドからINSERT、SELECT文などのSQLを発行する
+| | | 設定ファイル変更 | MySQLの設定ファイルからオプション変更を行う
+| | | パフォーマンスチューニング | オプション、SQLのパフォーマンスチューニングを学ぶ
 | ツール | [DB設計](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB) | [MySQL Workbench](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-db%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#mysql-workbench) | MySQL Workbenchのインストール、使い方を学びます
 | | | [OBER](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#ober) | OBERの使い方を学びます
 | ネットワーク/セキュリティ| ネットワーク | | 
