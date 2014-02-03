@@ -27,6 +27,16 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | | [Gitのブランチ運用](https://github.com/fact-real/developers_training_public/wiki/Git%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E9%81%8B%E7%94%A8) | fact-realでのGitのブランチ運用について学びます
 | | [Github](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---Github) | [Githubを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#github%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | issueやforkなどGithubの機能を学ぶ
 | |  | [Githubを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#github%E3%82%92%E4%BD%BF%E3%81%86) | Githubを使いGitとの連携を学びます
+| フロントエンド | [HTML/HTML5](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5) | [HTMLを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-html%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | HTMLや構造について理解する
+| | | [HTMLタグ](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-html%E3%82%BF%E3%82%B0) | HTMLタグを用いてフォームを作る
+| | | [文章構造](https://github.com/fact-real/developers_training_public/wiki/_preview#wiki-%E6%96%87%E7%AB%A0%E6%A7%8B%E9%80%A0) | HTML5の文章構造を理解する
+| | CSS | | 
+| | LESS | LESSを導入する | less.jsを用いてLESSをHTMLから読み込む 
+| | | LESSを記述する | 変数やmixinを用いてLESSを記述、HTMLに適用する
+| | | LESS to CSS | 作成したLESSをCSSにコンパイルする
+| | Sass | | 
+| | [CoffeeScript](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript) | [CoffeeScriptを触ってみる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript#coffeescript%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B) | CoffeeScriptを導入して実際に触ってみます
+| | Knockout.js | | 
 | 言語 | [PHP](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP) | [インストール](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#php%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB) | PHPをインストールします。
 | | | [フォーム作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E4%BD%9C%E6%88%90) | PHPでのフォーム作成を学びます
 | | | [DB操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%80%A4%E3%81%AEdb%E7%99%BB%E9%8C%B2) | PHPでのDB操作を学びます
@@ -50,17 +60,6 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | | SQL発行 | mysqlコマンドからINSERT、SELECT文などのSQLを発行する
 | ツール | [DB設計](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB) | [MySQL Workbench](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-db%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#mysql-workbench) | MySQL Workbenchのインストール、使い方を学びます
 | | | [OBER](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#ober) | OBERの使い方を学びます
-| フロントエンド | HTML | Hello World! | head、bodyタグ等を用いて文字を表示する
-| | |  タグを使う | 画像、表組、リンクなどをタグを使って表示する
-| | |  [フォームを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html) | inputタグを用いてフォームを作成する
-| | CSS | | 
-| | HTML5 | | 
-| | LESS | LESSを導入する | less.jsを用いてLESSをHTMLから読み込む 
-| | | LESSを記述する | 変数やmixinを用いてLESSを記述、HTMLに適用する
-| | | LESS to CSS | 作成したLESSをCSSにコンパイルする
-| | Sass | | 
-| | [CoffeeScript](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript) | [CoffeeScriptを触ってみる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript#coffeescript%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B) | CoffeeScriptを導入して実際に触ってみます
-| | Knockout.js | | 
 | ネットワーク/セキュリティ| ネットワーク | | 
 | | フロントエンドセキュリティ | |
 | | サーバーサイドセキュリティ | |
