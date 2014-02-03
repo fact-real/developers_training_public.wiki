@@ -29,7 +29,7 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | |  | [Githubを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#github%E3%82%92%E4%BD%BF%E3%81%86) | Githubを使いGitとの連携を学びます
 | フロントエンド | [HTML/HTML5](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5) | [HTMLを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-html%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | HTMLや構造について理解する
 | | | [HTMLタグ](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-html%E3%82%BF%E3%82%B0) | HTMLタグを用いてフォームを作る
-| | | [文章構造](https://github.com/fact-real/developers_training_public/wiki/_preview#wiki-%E6%96%87%E7%AB%A0%E6%A7%8B%E9%80%A0) | HTML5の文章構造を理解する
+| | | [文章構造](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-%E6%96%87%E7%AB%A0%E6%A7%8B%E9%80%A0) | HTML5の文章構造を理解する
 | | CSS | | 
 | | LESS | LESSを導入する | less.jsを用いてLESSをHTMLから読み込む 
 | | | LESSを記述する | 変数やmixinを用いてLESSを記述、HTMLに適用する
