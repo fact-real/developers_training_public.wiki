@@ -56,7 +56,6 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | | 設定ファイル変更 | MySQLの設定ファイルからオプション変更を行う
 | | | パフォーマンスチューニング | オプション、SQLのパフォーマンスチューニングを学ぶ
 | ツール | [DB設計](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB) | [MySQL Workbench](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-db%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#mysql-workbench) | MySQL Workbenchのインストール、使い方を学びます
-| | | [OBER](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#ober) | OBERの使い方を学びます
 | ネットワーク/セキュリティ| ネットワーク | | 
 | | フロントエンドセキュリティ | |
 | | サーバーサイドセキュリティ | |
