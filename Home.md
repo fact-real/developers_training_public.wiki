@@ -55,10 +55,12 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | | [ブログを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B) | Railsを用いてアプリを作ります
 | ミドルウェア | Apache | VirtualHostを設定する | confファイルを用いてVirtualHostを切る
 | | | moduleを設定する | confファイルを用いてmoduleを設定してみる
-| | MySQL | ユーザ作成 | mysqlコマンドからユーザを作成する
-| | | DB作成 | mysqlコマンドからDBを作成する
-| | | テーブル作成 | mysqlコマンドからテーブルを作成する
-| | | SQL発行 | mysqlコマンドからINSERT、SELECT文などのSQLを発行する
+| | MySQL | [DBを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-db%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | DBの仕組みについて理解する
+| | | [DB作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-db%E4%BD%9C%E6%88%90) | SQLからDBを作成する
+| | | [アカウント作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E4%BD%9C%E6%88%90) | SQLからアカウントを作成する
+| | | [テーブル作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E4%BD%9C%E6%88%90) | SQLからテーブルを作成する
+| | | [レコードの挿入・抽出]https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E6%8C%BF%E5%85%A5%E6%8A%BD%E5%87%BA() | SQLからレコードの挿入、抽出等を学ぶ
+| | | [バックアップ・リストア](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2) | DBのバックアップ、リストアについて学ぶ
 | | | 設定ファイル変更 | MySQLの設定ファイルからオプション変更を行う
 | | | パフォーマンスチューニング | オプション、SQLのパフォーマンスチューニングを学ぶ
 | ツール | [DB設計](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-DB%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB) | [MySQL Workbench](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-db%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#mysql-workbench) | MySQL Workbenchのインストール、使い方を学びます
