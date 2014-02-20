@@ -55,7 +55,7 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | | [ブログを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B) | Railsを用いてアプリを作ります
 | ミドルウェア | Apache | VirtualHostを設定する | confファイルを用いてVirtualHostを切る
 | | | moduleを設定する | confファイルを用いてmoduleを設定してみる
-| | MySQL | [DBを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-db%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | DBの仕組みについて理解する
+| | [MySQL](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql) | [DBを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-db%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | DBの仕組みについて理解する
 | | | [DB作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-db%E4%BD%9C%E6%88%90) | SQLからDBを作成する
 | | | [アカウント作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E4%BD%9C%E6%88%90) | SQLからアカウントを作成する
 | | | [テーブル作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E4%BD%9C%E6%88%90) | SQLからテーブルを作成する
