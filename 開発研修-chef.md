@@ -1,14 +1,13 @@
-Chefについては[公式ドキュメント](https://learnchef.opscode.com/)や[GitHub](https://github.com/opscode-cookbooks)を参考にして下さい。
+Chefについては[公式ドキュメント](https://learnchef.opscode.com/)や[GitHub](https://github.com/opscode-cookbooks)を参考にして下さい。  
+また、課題図書として[入門Chef Solo](http://www.amazon.co.jp/%E5%85%A5%E9%96%80Chef-Solo-Infrastructure-as-Code-ebook/dp/B00BSPH158)を読んでおくとよいです。
 
---
+## Chefを理解する
 
-### ■Chefを理解する
-
-#### 目的
+### ■目的
 
 Chefとはどういう仕組かを理解してもらいます。
 
-#### 課題
+### ■課題
 
 - Chefとはどんなツールか調べて下さい
 - Chefの以下ツール群について調べて下さい
@@ -29,24 +28,23 @@ Chefとはどういう仕組かを理解してもらいます。
 
 調べた結果はissueに記述して下さい。
 
---
+　
+## インストール
 
-### ■インストール
+### ■課題
 
-#### 課題
-
-[公式ドキュメント](https://learnchef.opscode.com/)を参考にしChefをインストールして下さい。※インストール前にRubyのバージョンを確認すること  
+[公式ドキュメント](https://learnchef.opscode.com/)を参考にしChefをインストールして下さい。  
+※インストール前にRubyのバージョンを確認すること  
 対応が終わったらインストールログをissueに記述して下さい。
 
---
+　
+## Hello Chef!
 
-### ■Hello Chef!
-
-#### 目的
+### ■目的
 
 簡単なRecipeを作成し、実際にChefを起動してみます。
 
-#### 課題
+### ■課題
 
 `Hello Chef!`とログを出力するRecipeを作成し、`chef-solo`コマンドを起動して実際に出力して下さい。
 
@@ -60,16 +58,15 @@ Chefとはどういう仕組かを理解してもらいます。
 
 実行結果はissueに記述して下さい。
 
---
+　
+## パッケージインストール
 
-### ■パッケージインストール
-
-#### 目的
+### ■目的
 
 Recipeのpackageリソースを用いてライブラリをインストールします。  
 参考：http://docs.opscode.com/resource_package.html
 
-#### 課題
+### ■課題
 
 インストールなどは全てpackageを用いて行って下さい。
 
@@ -81,15 +78,14 @@ Recipeのpackageリソースを用いてライブラリをインストールし�
 
 上記を全て1つのRecipeファイルにまとて、実行結果はissueに記述して下さい。
 
---
+　
+## ソースインストール
 
-### ■ソースインストール
-
-#### 目的
+### ■目的
 
 attributes、files, templatesを使ってソースからミドルウェアをインストールします。
 
-#### 課題
+### ■課題
 
 PHPを以下を満たす形でインストールして下さい。  
 参考：https://github.com/opscode-cookbooks/php
@@ -100,4 +96,4 @@ PHPを以下を満たす形でインストールして下さい。
 - files、templates、attributesを使ってPHPをインストールするRecipeを作成
 - `chef-solo`コマンドを実行してPHPをインストール
 
-実行結果とインストール確認のログはissueに記述して下さい。
+実行結果とインストール確認のログはIssueに記述して下さい。
