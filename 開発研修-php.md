@@ -4,23 +4,15 @@ http://php.net/manual/ja/index.php
 コーディングルールはPEARに基づいて下さい。  
 http://pear.php.net/manual/ja/standards.php
 
-### PHPのインストール
+## フォーム作成
 
-#### 目的
-
-#### 課題
-
---
-
-### フォーム作成
-
-#### 目的
+### ■目的
 
 入力値復帰やvalidateなど、フォーム作成に必要な事を学びます。  
 ページ構成は下記を参照して下さい。  
 https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html
 
-#### 課題
+#### ■課題
 
 以下、仕様を満たすフォームを作成して下さい。
 
@@ -53,16 +45,13 @@ https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%
 | - | - | - | - | テキストボックスを入力した時には、その他に自動でチェックを入れる |
 | ご意見 | textarea |  |  |  |
 
+　
+## フォーム値のDB登録
 
-
---
-
-### フォーム値のDB登録
-
-#### 目的
+### ■目的
 
 PHPからのDBへの登録を学びます。
 
-#### 課題
+### ■課題
 
 フォーム作成を基に、入力した値をDBに登録するようにして下さい。
