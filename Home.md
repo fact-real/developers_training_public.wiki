@@ -9,6 +9,11 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 ## 作業環境
 - [作業環境の作成](https://github.com/fact-real/developers_training_public/wiki/%E4%BD%9C%E6%A5%AD%E7%92%B0%E5%A2%83%E3%81%AE%E4%BD%9C%E6%88%90)
 
+## 課題図書
+- Webを支える技術 ── HTTP，URI，HTML，そしてREST
+- リーダブルコード
+- 体系的に学ぶ 安全なWebアプリケーションの作り方　脆弱性が生まれる原理と対策の実践
+
 ## 研修一覧
 
 |カテゴリ|項目|研修|内容|
@@ -60,4 +65,8 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | ネットワーク/セキュリティ| ネットワーク | | 
 | | フロントエンドセキュリティ | |
 | | サーバーサイドセキュリティ | |
-| [テスト](https://github.com/fact-real/developers_training_public/wiki/%E3%83%86%E3%82%B9%E3%83%88) | | 
+| テスト | [サーバサイドテスト](https://github.com/fact-real/developers_training_public/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%82%B5%E3%82%A4%E3%83%89%E3%83%86%E3%82%B9%E3%83%88#wiki-%E8%87%AA%E5%8B%95%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%9F%BA%E7%A4%8E) | [自動ユニットテストの基礎](https://github.com/fact-real/developers_training_public/wiki/%E3%83%86%E3%82%B9%E3%83%88#wiki-%E8%87%AA%E5%8B%95%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%9F%BA%E7%A4%8E) | フレームワークやテスト記述について学ぶ
+| | | [テストダブル](https://github.com/fact-real/developers_training_public/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%82%B5%E3%82%A4%E3%83%89%E3%83%86%E3%82%B9%E3%83%88#wiki-%E3%83%86%E3%82%B9%E3%83%88%E3%83%80%E3%83%96%E3%83%AB) | テストダブルの意味と用途を学ぶ
+| | | [テスト駆動開発（基礎編）](https://github.com/fact-real/developers_training_public/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%82%B5%E3%82%A4%E3%83%89%E3%83%86%E3%82%B9%E3%83%88#wiki-%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA%E5%9F%BA%E7%A4%8E%E7%B7%A8) | TDDの基礎を学ぶ
+| | | [テスト駆動開発（実践編）](https://github.com/fact-real/developers_training_public/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%82%B5%E3%82%A4%E3%83%89%E3%83%86%E3%82%B9%E3%83%88#wiki-%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA%E5%AE%9F%E8%B7%B5%E7%B7%A8) | TDDを実践する
+| | フロントエンドテスト | |
