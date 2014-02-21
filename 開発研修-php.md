@@ -46,12 +46,14 @@ https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%
 | ご意見 | textarea |  |  |  |
 
 　
-## フォーム値のDB登録
+## DBへの接続と操作
 
 ### ■目的
 
-PHPからのDBへの登録を学びます。
+PHPからDBへの接続と操作について学びます。
 
 ### ■課題
 
-フォーム作成を基に、入力した値をDBに登録するようにして下さい。
+完了画面に遷移した際に、DBへ接続しフォームの値を登録して下さい。  
+DB設計は下記を参考にして下さい。  
+https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E4%BD%9C%E6%88%90
