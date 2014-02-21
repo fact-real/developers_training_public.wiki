@@ -58,7 +58,8 @@ $str = "abcdefgaabbacd";
 $array = array(
     1 => 'first',
     2 => 'second',
-    3 => 'third');
+    3 => 'third'
+);
 ```
 
 - `for`を使って配列の要素を全て出力
