@@ -46,14 +46,14 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | [CoffeeScript](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript) | [CoffeeScriptを触ってみる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript#coffeescript%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B) | CoffeeScriptを導入して実際に触ってみます
 | | Knockout.js | | 
 | サーバサイド | [PHP](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP) | [フォーム作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E4%BD%9C%E6%88%90) | PHPでのフォーム作成を学びます
-| | | [DB操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%80%A4%E3%81%AEdb%E7%99%BB%E9%8C%B2) | PHPでのDB操作を学びます
-| | [Ruby](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby) | [Rubyの文法](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-ruby#ruby%E3%81%AE%E6%96%87%E6%B3%95) | 基本的なRubyの文法を理解します
+| | | [DBへの接続と操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%80%A4%E3%81%AEdb%E7%99%BB%E9%8C%B2) | PHPからDBへ接続と操作について学ぶ
+| | [Ruby](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby) | [Rubyの文法](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-ruby#ruby%E3%81%AE%E6%96%87%E6%B3%95) | 基本的なRubyの文法を理解する
 | | [オブジェクト指向](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%8C%87%E5%90%91) | | オブジェクト指向の基礎知識を学びます
 | フレームワーク | フレームワーク | MVCを理解する | MVCフレームワークについて調べる
 | | Symfony | Symfonyを入れる | Symfonyを用いてHello World!を出力する
-| | [Rails](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails) | [コマンドを調べる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-rails#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B) | 基本的なRailsのコマンドについて理解します
-| |  | [Railsを起動する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-rails#rails%E3%82%92%E8%B5%B7%E5%8B%95%E3%81%99%E3%82%8B) | 自力でRailsのセットアップをします
-| | | [ブログを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B) | Railsを用いてアプリを作ります
+| | [Rails](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails) | [コマンドを調べる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-rails#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B) | 基本的なRailsのコマンドについて理解する
+| |  | [Railsを起動する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-rails#rails%E3%82%92%E8%B5%B7%E5%8B%95%E3%81%99%E3%82%8B) | 自力でRailsのセットアップを行う
+| | | [ブログを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B) | Railsを用いてアプリを作成する
 | ミドルウェア | Apache | VirtualHostを設定する | confファイルを用いてVirtualHostを切る
 | | | moduleを設定する | confファイルを用いてmoduleを設定してみる
 | | [MySQL](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql) | [DBを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-db%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B) | DBの仕組みについて理解する
