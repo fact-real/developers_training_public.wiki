@@ -56,7 +56,7 @@ PHPからDBへの接続と操作について学びます。
 
 完了画面に遷移した際に、DBへ接続しフォームの値を登録して下さい。  
 DB設計は下記を参考にして下さい。  
-https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E4%BD%9C%E6%88%90
+https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-db%E8%A8%AD%E8%A8%88%E3%83%84%E3%83%BC%E3%83%AB#mysql-workbench
 
 　
 ## フォームデータの一覧表示
