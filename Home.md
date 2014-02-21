@@ -46,7 +46,8 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | [CoffeeScript](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript) | [CoffeeScriptを触ってみる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CoffeeScript#coffeescript%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B) | CoffeeScriptを導入して実際に触ってみます
 | | Knockout.js | | 
 | サーバサイド | [PHP](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP) | [フォーム作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E4%BD%9C%E6%88%90) | PHPでのフォーム作成を学びます
-| | | [DBへの接続と操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%80%A4%E3%81%AEdb%E7%99%BB%E9%8C%B2) | PHPからDBへ接続と操作について学ぶ
+| | | [DBへの接続と操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-php#wiki-db%E3%81%B8%E3%81%AE%E6%8E%A5%E7%B6%9A%E3%81%A8%E6%93%8D%E4%BD%9C) | PHPからDBへ接続と操作について学ぶ
+| | | [フォーム値の一覧表示](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-php#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%80%A4%E3%81%AE%E4%B8%80%E8%A6%A7%E8%A1%A8%E7%A4%BA) | PHPからDBのデータを取得する方法を学ぶ
 | | [Ruby](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby) | [Rubyの文法](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-ruby#ruby%E3%81%AE%E6%96%87%E6%B3%95) | 基本的なRubyの文法を理解する
 | | [オブジェクト指向](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%8C%87%E5%90%91) | | オブジェクト指向の基礎知識を学びます
 | フレームワーク | フレームワーク | MVCを理解する | MVCフレームワークについて調べる
