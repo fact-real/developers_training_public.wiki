@@ -46,7 +46,7 @@ https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%
 | ご意見 | textarea |  |  |  |
 
 　
-## DBへの接続と操作
+## フォーム登録
 
 ### ■目的
 
@@ -59,7 +59,7 @@ DB設計は下記を参考にして下さい。
 https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-mysql#wiki-%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E4%BD%9C%E6%88%90
 
 　
-## フォーム値の一覧表示
+## フォームデータの一覧表示
 
 ### ■課題
 
