@@ -59,7 +59,8 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 | | [Ruby](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Ruby) | [Rubyの文法](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-ruby#ruby%E3%81%AE%E6%96%87%E6%B3%95) | 基本的なRubyの文法を理解する
 | | [オブジェクト指向](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%8C%87%E5%90%91) | | オブジェクト指向の基礎知識を学びます
 | フレームワーク | フレームワーク | MVCを理解する | MVCフレームワークについて調べる
-| | Symfony | Symfonyを入れる | Symfonyを用いてHello World!を出力する
+| | Laravel | プロジェクト作成 | Laravelでプロジェクトを作成する
+| | | ページ表示 | RoutingやControllerを設定してページを表示する
 | | [Rails](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails) | [コマンドを調べる](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-rails#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B) | 基本的なRailsのコマンドについて理解する
 | |  | [Railsを起動する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-rails#rails%E3%82%92%E8%B5%B7%E5%8B%95%E3%81%99%E3%82%8B) | 自力でRailsのセットアップを行う
 | | | [ブログを作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Rails#%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B) | Railsを用いてアプリを作成する
