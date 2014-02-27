@@ -39,6 +39,10 @@ HTMLのタグを理解し、実際に簡単なフォームを作成します。
 
 - 次のフォーム画面へ遷移するリンク
 
+![](https://raw.github.com/fact-real/developers_training_public/master/sample/image/html_top.png)
+
+　
+
 ### フォーム画面
 
 - 以下のフォーム項目
@@ -56,18 +60,29 @@ HTMLのタグを理解し、実際に簡単なフォームを作成します。
 趣味 | チェックボックス 設問:趣味はなんですか 選択肢:音楽鑑賞,映画鑑賞,その他(テキストボックスあり) | 
 ご意見 | テキストエリア
 
+![](https://raw.github.com/fact-real/developers_training_public/master/sample/image/html_form.png)
+
+　
+
 ### 確認画面
 
 - フォーム画面で入力した値を表形式で表示(今はあてでよい)
 - フォーム画面へ戻るボタン
 - 完了画面へ遷移するボタン
 
+![](https://raw.github.com/fact-real/developers_training_public/master/sample/image/html_confirm.png)
+
+　
+
 ### 完了
 
 - 「応募しました」という文言表示
 - トップページへ遷移するリンク
 
+![](https://raw.github.com/fact-real/developers_training_public/master/sample/image/html_exec.png)
+
 　
+
 ## 文章構造
 
 ### ■目的
