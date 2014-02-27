@@ -73,7 +73,7 @@ $array = array(
 
 入力値復帰やvalidateなど、フォーム作成に必要な事を学びます。  
 ページ構成は下記を参照して下さい。  
-https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html
+https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5
 
 #### ■課題
 
