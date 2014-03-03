@@ -69,7 +69,7 @@ Laravelを調べる時は公式サイトなどを活用して下さい。
 - DB接続を行う
 - 登録する際にはトランザクション処理をする
 - クエリビルダーを利用する
-- http://laravel4.kore1server.com/docs/dtabase
+- http://laravel4.kore1server.com/docs/database
 
 　
 
