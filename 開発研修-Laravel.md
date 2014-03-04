@@ -39,26 +39,26 @@ Laravelを調べる時は公式サイトなどを活用して下さい。
 
 　
 
+## テンプレートエンジンのbladeを使う
+
+### ■概要
+
+- viewをHTMLからbladeに変更
+- routingでアサインした値を表示する
+- この流れで入力した値を復帰する処理も書く
+- http://laravel4.kore1server.com/docs/requests
+- http://laravel4.kore1server.com/docs/responses
+
+　
+
 ## Controller作成
 
 ### ■概要
 
 - Controllerを作成
 - routingをControllerに対応
+- routingで書いたアサインなどを全てControllerに集約
 - http://laravel4.kore1server.com/docs/controllers
-
-　
-
-## テンプレートエンジンのbladeを使う
-
-### ■概要
-
-- Controllerから値をアサイン
-- viewをHTMLからbladeに変更
-- アサインした値を表示する
-- この流れで入力した値を復帰する処理も書く
-- http://laravel4.kore1server.com/docs/controllers
-- http://laravel4.kore1server.com/docs/requests
 
 　
 
