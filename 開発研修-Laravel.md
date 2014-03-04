@@ -1,5 +1,3 @@
-**[WIP]**
-
 Laravelは最近トレンドになっているPHPのフレームワークです。  
 ここではLaravelを触るのを通じてフレームワークについて学びます。  
 Laravelを調べる時は公式サイトなどを活用して下さい。  
@@ -14,68 +12,92 @@ Laravelを調べる時は公式サイトなどを活用して下さい。
 
 ## インストールと設定
 
-### ■概要
+### ■目的
 
-- プロジェクト作成を行う
-- ブラウザ確認まで
-- http://laravel4.kore1server.com/docs/installation
+Laravelのインストール(プロジェクト作成)と初期設定について学びます。
 
-### ■タスク
+### ■課題
 
-- 事前にApacheのVH切っておく
-- Laravel、Composerインストーラーは事前に設定済み
+`composer`コマンドを用いて、`$HOME/public_html/`直下に`laravel_training`というフォルダ名でLaravelをインストールして下さい。  
+(Laravelのインストーラーは設定済みです)  
+インストールしたらLaravelの公式サイトを参考に初期設定をし、ブラウザで以下ページを確認出来るようにして下さい。  
+確認出来たら、GitHubでLaravel用のリポジトリを作成し`laravel_training`をGitHubで管理するように設定して下さい。
 
 　
 
 ## routingとview作成
 
-### ■概要
+### ■目的
 
-- routingとviewを作成
-- viewはとりあえず素のHTML
-- HTMLで作成したフォーム画面を取り込んでもらう
-- フォーム画面以降はPOST
-- http://laravel4.kore1server.com/docs/routing
+Laravelのroutingとviewを作成してMVCのVについて学びます。
+
+### ■課題
+
+Laravelのroutingとviewを用いて、[HTML/HTML5 > HTMLタグ](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-html-html5#wiki-html%E3%82%BF%E3%82%B0)と同様の静的フォーム画面を作成して下さい。
+
+- TOP、フォーム画面はGET
+- 確認画面、完了画面はPOST
+
+作成したらGitHubのPRを共有して下さい。
 
 　
 
-## テンプレートエンジンのbladeを使う
+## テンプレートエンジンのBladeを使う
 
-### ■概要
+### ■目的
 
-- viewをHTMLからbladeに変更
-- routingでアサインした値を表示する
-- この流れで入力した値を復帰する処理も書く
-- http://laravel4.kore1server.com/docs/requests
-- http://laravel4.kore1server.com/docs/responses
+Laravelで採用しているBladeを用いて、テンプレートエンジンについて学びます。
+
+### ■課題
+
+LaravelではテンプレートエンジンにBladeを採用しています。  
+前課題で作成した静的HTMLをBladeにし以下を対応して下さい。
+
+- 確認画面でフォームで入力した値を表示
+- 確認画面からフォームへ戻ったら入力値を復帰
+- `<? echo $name; ?>`といったPHP構文をviewで使わない
+- routingとBladeを用いて値の表示、復帰を対応
+- Bladeの書き方に関しては[ここ辺り](http://laravel4.kore1server.com/docs/templates)を参照
+
+対応したらGitHubのPRを共有して下さい。
 
 　
 
 ## Controller作成
 
-### ■概要
+### ■目的
 
-- Controllerを作成
-- routingをControllerに対応
-- routingで書いたアサインなどを全てControllerに集約
-- http://laravel4.kore1server.com/docs/controllers
+LaravelのControllerを作成してMVCのCについて学びます。
 
-　
+### ■課題
 
-## DB接続、登録、取得
-
-### ■概要
-
-- DB接続を行う
-- 登録する際にはトランザクション処理をする
-- クエリビルダーを利用する
-- http://laravel4.kore1server.com/docs/database
+Controllerを作成し、routing内で行っていた値の取得やアサインを全てControllerで行って下さい。  
+routingには`Route::get('user/{id}', 'UserController@showProfile');`のようにメソッド、URL、Controllerのみを定義して下さい。  
+対応したらGitHubのPRで共有して下さい。
 
 　
 
-## エラー、セキュリティチェック
+## フォームのバリデーション、CSRF対策
 
-### ■概要
+### ■目的
 
-- フォームのエラーチェック
-- CSRF対策
+Laravelでのフォームバリデーション、CSRF対策について学びます。
+
+### ■課題
+
+[PHP > フォーム作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-php#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E4%BD%9C%E6%88%90)と同様の対応をLaravelを用いて対応して下さい。  
+対応したらGitHubのPRで共有して下さい。
+
+　
+
+## DB接続、登録
+
+### ■目的
+
+LaravelでのDB接続、データ登録について学びます。
+
+### ■課題
+
+前課題で作成したものに対し、完了画面でDBへフォームデータを登録するようにして下さい。  
+DBは[PHP > フォーム登録](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-php#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E7%99%BB%E9%8C%B2)で作成したDBを利用して下さい。  
+対応したらGitHubのPRを共有して下さい。
