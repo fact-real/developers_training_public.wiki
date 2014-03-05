@@ -20,7 +20,10 @@ Laravelのインストール(プロジェクト作成)と初期設定につい�
 
 `composer`コマンドを用いて、`$HOME/public_html/`直下に`laravel_training`というフォルダ名でLaravelをインストールして下さい。  
 (Laravelのインストーラーは設定済みです)  
-インストールしたらLaravelの公式サイトを参考に初期設定をし、ブラウザで以下ページを確認出来るようにして下さい。  
+インストールしたらLaravelの公式サイトを参考に初期設定をし、ブラウザで以下ページを確認出来るようにして下さい。
+
+![](https://raw.github.com/fact-real/developers_training_public/master/sample/image/laravel.png)
+
 確認出来たら、GitHubでLaravel用のリポジトリを作成し`laravel_training`をGitHubで管理するように設定して下さい。
 
 　
