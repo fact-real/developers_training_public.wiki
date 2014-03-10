@@ -4,7 +4,7 @@ fact-realで開発するにあたり、必要な事を学んでいきます。
 - [研修の目的](https://github.com/fact-real/developers_training_public/wiki/%E7%A0%94%E4%BF%AE%E3%81%AE%E7%9B%AE%E7%9A%84)
 - [研修の進め方](https://github.com/fact-real/developers_training_public/wiki/%E7%A0%94%E4%BF%AE%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9)
 - [デバッグの基本](https://github.com/fact-real/developers_training_public/wiki/%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%AE%E5%9F%BA%E6%9C%AC)
-- [工数見積り](https://github.com/fact-real/developers_training_public/wiki/%E5%B7%A5%E6%95%B0%E8%A6%8B%E7%A9%8D%E3%82%8A)
+- [工数見積](https://github.com/fact-real/developers_training_public/wiki/%E5%B7%A5%E6%95%B0%E8%A6%8B%E7%A9%8D)
 - [バックアップ](https://github.com/fact-real/developers_training_public/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)
 
 ## 作業環境
