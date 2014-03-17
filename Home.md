@@ -128,7 +128,6 @@ Linux基礎
 -
 
 - Apache
- - VH設定
  - module設定
 - MySQL
  - 設定ファイル変更
