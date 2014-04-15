@@ -63,13 +63,13 @@ Linux基礎
 サーバサイド
 ---
 
+- 課題図書
+ - リーダブルコード
+ -  全章
 - PHP
  - [PHPを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-php#wiki-php%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
  - [PHPを書く](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-php#wiki-php%E3%82%92%E6%9B%B8%E3%81%8F)
  - [フォーム作成](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-PHP#wiki-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E4%BD%9C%E6%88%90)
-- 課題図書
- - リーダブルコード
- -  全章
 
 データベース
 ---
