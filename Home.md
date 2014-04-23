@@ -1,4 +1,4 @@
-fact-realで開発するにあたり、必要な事を学んでいきますa。
+fact-realで開発するにあたり、必要な事を学んでいきます。
 
 [研修一覧](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E7%A0%94%E4%BF%AE%E4%B8%80%E8%A6%A7)
 
