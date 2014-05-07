@@ -1,1 +1,1 @@
-Copyright (C) fact-real, Inc. All rights reserved
+Copyright (C) fact-real, Inc. MIT License
