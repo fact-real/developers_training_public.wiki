@@ -84,7 +84,7 @@ SQLを用いてテーブル作成、操作を学びます。
 | カラム名 | 型 | NULL可 |
 |----|---|---|
 | id | INT | NO |
-| title | VARHCAR(32) | YES |
+| title | VARCHAR(32) | YES |
 | note | TEXT | YES |
 | created_at | DATETIME | NO |
 
@@ -97,8 +97,8 @@ SQLを用いてテーブル作成、操作を学びます。
 テーブル削除、再作成をせずに以下のカラム追加、変更、削除をして下さい。
 
 - titleの次に以下のカラムを追加
- - カラム名：editor 型：VARCAR(16) NULL化：YES
-- titleのNULL化をNOに変更
+ - カラム名：editor 型：VARCHAR(16) NULL可：YES
+- titleのNULL可をNOに変更
 - noteを削除
 
 ### ■課題4
