@@ -18,7 +18,7 @@
  
 日本語名|カラム名|型
 ---|---|---
-都道府県ID|pref_id|ID
+都道府県ID|pref_id|INT
 都道府県名|pref_name|TEXT
 
 --
