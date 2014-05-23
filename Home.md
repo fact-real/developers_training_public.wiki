@@ -108,7 +108,7 @@ Linux基礎
 
 - JavaScript/jQuery
  - [JavaScript/jQueryを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-JavaScript-jQuery#wiki-javascriptjquery%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
- - [Hellow World!](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-JavaScript-jQuery#wiki-hellow-world)
+ - [Hello World!](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-JavaScript-jQuery#wiki-hello-world)
  - [関数を作る](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-JavaScript-jQuery#wiki-%E9%96%A2%E6%95%B0%E3%82%92%E4%BD%9C%E3%82%8B)
  - [DOM操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-JavaScript-jQuery#wiki-dom%E6%93%8D%E4%BD%9C)
  - [イベント操作](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-JavaScript-jQuery#wiki-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%93%8D%E4%BD%9C)
