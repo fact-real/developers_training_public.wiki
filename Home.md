@@ -37,6 +37,17 @@ Linux基礎
  - [正規表現](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE)
  - [鍵交換](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-Linux#wiki-%E9%8D%B5%E4%BA%A4%E6%8F%9B)
 
+バージョン管理
+---
+
+- Git
+ - [Gitを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---git#wiki-git%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
+ - [コマンドを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---git#wiki-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E4%BD%BF%E3%81%86)
+ - [Gitのブランチ運用](https://github.com/fact-real/developers_training_public/wiki/Git%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E9%81%8B%E7%94%A8)
+- GitHub
+ - [GitHubを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#wiki-github%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
+ - [GitHubを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#wiki-github%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
+
 フロントエンド
 ---
 
@@ -48,17 +59,6 @@ Linux基礎
  - [CSSを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#wiki-css%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
  - [CSSを用いたレイアウト](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#wiki-css%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88)
  - [CSSの外部ファイル化](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#wiki-css%E3%81%AE%E5%A4%96%E9%83%A8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%8C%96)
-
-バージョン管理
----
-
-- Git
- - [Gitを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---git#wiki-git%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
- - [コマンドを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---git#wiki-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E4%BD%BF%E3%81%86)
- - [Gitのブランチ運用](https://github.com/fact-real/developers_training_public/wiki/Git%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E9%81%8B%E7%94%A8)
-- GitHub
- - [GitHubを理解する](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#wiki-github%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
- - [GitHubを使う](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE---github#wiki-github%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
 
 サーバサイド
 ---
