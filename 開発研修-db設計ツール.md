@@ -10,7 +10,7 @@
 姓|last_name|TEXT
 名|first_name|TEXT
 メールアドレス|email|varchar(255)
-都道府県ID|pref_id|ID
+都道府県ID|pref_id|INT
 登録日時|created_at|datetime
 更新日時|updated_at|timestamp
 
