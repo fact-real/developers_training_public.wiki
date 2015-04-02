@@ -111,7 +111,7 @@ CSSを用いてより実践的なレイアウトを学びます。
 </html>
 ```
 CSSを外部ファイル化し、以下のレイアウトを対応して下さい。  
-見本: http://gyazo.x64.fact/data/c062e24744e311cf51079521c218d919.png
+見本: http://gyazo.x64.fact/data/6c48772aff2e04ab3057f5e57e581102.png
 
 - `body`
   - 背景色を薄いグレー(#eee)にする
