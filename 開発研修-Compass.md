@@ -32,4 +32,4 @@ CSS研修第4回・Sass研修第4回で作成した課題について、以下�
   - `inline-block`
   - `clearfix`
 
-PRにはscssファイルとコンパイルしたcssファイルを含めて下さい。
+PRにはscssファイルとコンパイルしたcssファイル、`config.rb`を含めて下さい。
