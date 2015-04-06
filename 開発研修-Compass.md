@@ -25,7 +25,7 @@ Compassを使ってレイアウトを変更します。
 ### ■課題
 CSS研修第4回・Sass研修第4回で作成した課題について、以下対応してください。  
 - Compassプロジェクトを作成する。プロジェクト名は`compass_training`とし、初期ファイル(ie.scss, print.scss等)が作られないようにする
-- HTMLファイルを`compass-training/`内に設置し、次の一文を変更する
+- HTMLファイルを`compass-training/`内に設置し、次の一文を変更する  
 `<link rel="stylesheet" href="style2.css" />`  
 ↓  
 `<link rel="stylesheet" href="css/style.css" />`
