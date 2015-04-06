@@ -30,6 +30,16 @@ CSS研修第4回・Sass研修第4回で作成した課題について、以下�
 ↓  
 `<link rel="stylesheet" href="css/style.css" />`
 - 出力先のcssのディレクトリが`css/`になるように、`config.rb`の設定を変更する
+- ここまでの作業でディレクトリ構成は次のようになる
+```
+compass_training/
+└ sass/
+│ └ style.sass
+└ css/
+　└ style.css(コンパイルで生成される)
+index.html
+config.rb
+```
 - HTMLファイルから次の1文を削除し、CSSリセットをCompassで行う  
 `<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css" />`
 - 次のCompassライブラリを使い、[CSS研修第4回](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#css%E3%81%A7%E3%82%82%E3%81%A3%E3%81%A8%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88)のレイアウトをSassで対応する
