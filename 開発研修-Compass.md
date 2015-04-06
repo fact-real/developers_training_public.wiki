@@ -34,7 +34,7 @@ CSS研修第4回・Sass研修第4回で作成した課題について、以下�
 ```
 compass_training/
 └ sass/
-│ └ style.sass
+│ └ style.scss
 └ css/ *1
 　└ style.css *1
 index.html
