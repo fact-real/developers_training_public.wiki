@@ -29,16 +29,18 @@ CSS研修第4回・Sass研修第4回で作成した課題について、以下�
 `<link rel="stylesheet" href="style2.css" />`  
 ↓  
 `<link rel="stylesheet" href="css/style.css" />`
-- 出力先のcssのディレクトリが`css/`になるように、`config.rb`の設定を変更する
+- CSS出力先のディレクトリが`css/`になるように、`config.rb`の設定を変更する
 - ここまでの作業でディレクトリ構成は次のようになる
 ```
 compass_training/
 └ sass/
 │ └ style.sass
-└ css/
-　└ style.css(コンパイルで生成される)
+└ css/ *1
+　└ style.css *1
 index.html
 config.rb
+
+*1・・・Sassファイルをコンパイルした後に自動生成される
 ```
 - HTMLファイルから次の1文を削除し、CSSリセットをCompassで行う  
 `<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css" />`
