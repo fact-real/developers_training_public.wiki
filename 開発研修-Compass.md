@@ -40,7 +40,7 @@ compass_training/
 index.html
 config.rb
 
-*1・・・Sassファイルをコンパイルした後に自動生成される
+*1・・・scssファイルをコンパイルした後に自動生成される
 ```
 - HTMLファイルから次の1文を削除し、CSSリセットをCompassで行う  
 `<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css" />`
