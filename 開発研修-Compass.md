@@ -24,10 +24,15 @@ Compassの開発環境を整えます。
 Compassを使ってレイアウトを変更します。
 ### ■課題
 CSS研修第4回・Sass研修第4回で作成した課題について、以下対応してください。  
-- // **TODO: Compassプロジェクトのディレクトリ構成考える**
+- Compassプロジェクトを作成する。プロジェクト名は`compass_training`とし、初期ファイル(ie.scss, print.scss等)が作られないようにする
+- HTMLファイルを`compass-training/`内に設置し、次の一文を変更する
+`<link rel="stylesheet" href="style2.css" />`
+↓
+`<link rel="stylesheet" href="css/style.css" />`
+- 出力先のcssのディレクトリが`css/`になるように、`config.rb`の設定を変更する
 - HTMLファイルから次の1文を削除し、CSSリセットをCompassで行う  
 `<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css" />`
-- 次のCompassライブラリを使う
+- 次のCompassライブラリを使い、[CSS研修第4回](https://github.com/fact-real/developers_training_public/wiki/%E9%96%8B%E7%99%BA%E7%A0%94%E4%BF%AE-CSS#css%E3%81%A7%E3%82%82%E3%81%A3%E3%81%A8%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88)のレイアウトをSassで対応する
   - `box-shadow`
   - `inline-block`
   - `clearfix`
