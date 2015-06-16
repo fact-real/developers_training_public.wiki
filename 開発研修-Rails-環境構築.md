@@ -33,3 +33,4 @@ Railsの開発環境を作れるようになる。 bundlerなどの、Ruby開発
 ### 課題3
 - Rails研修用のディレクトリで`bundle exec rails new .`を実行してください
  - `rails new .`の前に`bundle exec`を記述する理由を調べてください
+ - `rails new .`が何をするコマンドなのか調べてください
