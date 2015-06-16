@@ -19,6 +19,7 @@ Railsの開発環境を作れるようになる。 bundlerなどの、Ruby開発
 - bundler
 - Gemfile
 - Gemfile.lock
+- Rails
 
 ## 課題
 ### 課題1
@@ -34,3 +35,9 @@ Railsの開発環境を作れるようになる。 bundlerなどの、Ruby開発
 - Rails研修用のディレクトリで`bundle exec rails new .`を実行してください
  - `rails new .`の前に`bundle exec`を記述する理由を調べてください
  - `rails new .`が何をするコマンドなのか調べてください
+
+### 課題4
+- コマンドでrailsサーバーを起動し、アクセスできる状態にしてください
+ - アクセスできるurlをメンターに共有してください
+
+[参考](http://railsdoc.com/rails)
