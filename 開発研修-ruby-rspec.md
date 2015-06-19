@@ -41,3 +41,7 @@ rspecを記述・実行できるようになる。完結に記述できるよう
  - http://qiita.com/jnchito/items/47f539ddca7dbc01acef
 
 ※ブランチのマージはgithub上で行うのでローカルでのマージ作業は不要です
+
+### 課題3
+- こちらの記事を参考に第2イテレーションのコードを写経してください。
+ - http://qiita.com/jnchito/items/b1215a5d548cac4c7de6
